@@ -1,6 +1,6 @@
 // Configuration
 const CONFIG = {
-    url: 'https://www.collectifnord.ca/carte/', // URL à modifier selon ton hébergement
+    url: 'https://jeanseb88.github.io/carte/', // URL à modifier selon ton hébergement
     name: 'Jean-Sébastien Rodriguez',
     title: 'Président',
     company: 'Collectif Nord'
