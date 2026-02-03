@@ -1,0 +1,271 @@
+/* Variables de couleurs Collectif Nord */
+:root {
+    --gold: #D4A84B;
+    --gold-light: #E5C77A;
+    --blue-dark: #1A2744;
+    --blue-medium: #2A3F5F;
+    --blue-light: #4A7FBA;
+    --white: #FFFFFF;
+    --gray-light: rgba(255, 255, 255, 0.8);
+}
+
+/* Reset et base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+    background: linear-gradient(135deg, var(--blue-light) 0%, var(--blue-dark) 50%, var(--blue-medium) 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Container principal */
+.card-container {
+    width: 100%;
+    max-width: 400px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-radius: 24px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 32px 24px;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.4);
+}
+
+/* Header */
+.card-header {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.logo-container {
+    margin-bottom: 20px;
+}
+
+.logo {
+    height: 60px;
+    width: auto;
+}
+
+.profile-info {
+    color: var(--white);
+}
+
+.name {
+    font-size: 1.75rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+    letter-spacing: -0.02em;
+}
+
+.title {
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: var(--gold);
+    margin-bottom: 4px;
+}
+
+.company {
+    font-size: 1rem;
+    color: var(--gray-light);
+    font-weight: 400;
+}
+
+/* Boutons d'action */
+.actions {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.action-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 16px 12px;
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 16px;
+    color: var(--white);
+    text-decoration: none;
+    font-size: 0.875rem;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.action-btn:hover,
+.action-btn:active {
+    background: rgba(255, 255, 255, 0.25);
+    transform: translateY(-2px);
+}
+
+.action-btn .icon {
+    width: 24px;
+    height: 24px;
+    color: var(--gold);
+}
+
+/* Bouton sauvegarder contact */
+.save-contact {
+    margin-bottom: 24px;
+}
+
+.save-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    width: 100%;
+    padding: 16px 24px;
+    background: var(--gold);
+    border: none;
+    border-radius: 16px;
+    color: var(--blue-dark);
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+.save-btn:hover,
+.save-btn:active {
+    background: var(--gold-light);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px -5px rgba(212, 168, 75, 0.4);
+}
+
+.save-btn .icon {
+    width: 20px;
+    height: 20px;
+}
+
+/* QR Code section */
+.qr-section {
+    text-align: center;
+    padding: 20px;
+    background: var(--white);
+    border-radius: 16px;
+    margin-bottom: 20px;
+}
+
+.qr-label {
+    font-size: 0.875rem;
+    color: var(--blue-dark);
+    margin-bottom: 16px;
+    font-weight: 500;
+}
+
+#qrcode {
+    display: flex;
+    justify-content: center;
+}
+
+#qrcode canvas,
+#qrcode img {
+    border-radius: 8px;
+}
+
+/* PWA Prompt */
+.pwa-prompt {
+    text-align: center;
+    padding: 16px;
+    background: rgba(212, 168, 75, 0.2);
+    border: 1px solid var(--gold);
+    border-radius: 12px;
+    color: var(--white);
+    font-size: 0.875rem;
+    display: none;
+}
+
+.pwa-prompt.show {
+    display: block;
+}
+
+.pwa-instructions {
+    margin: 8px 0;
+    color: var(--gray-light);
+}
+
+.inline-icon {
+    width: 18px;
+    height: 18px;
+    vertical-align: middle;
+    color: var(--gold);
+}
+
+.dismiss-btn {
+    margin-top: 12px;
+    padding: 8px 20px;
+    background: var(--gold);
+    border: none;
+    border-radius: 8px;
+    color: var(--blue-dark);
+    font-size: 0.875rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.dismiss-btn:hover {
+    background: var(--gold-light);
+}
+
+/* Responsive */
+@media (max-width: 380px) {
+    .card-container {
+        padding: 24px 16px;
+    }
+
+    .name {
+        font-size: 1.5rem;
+    }
+
+    .actions {
+        gap: 8px;
+    }
+
+    .action-btn {
+        padding: 12px 8px;
+        font-size: 0.8rem;
+    }
+}
+
+/* Animation d'entrée */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.card-container {
+    animation: fadeInUp 0.5s ease-out;
+}
+
+/* Safe area pour iPhone X+ */
+@supports (padding-bottom: env(safe-area-inset-bottom)) {
+    body {
+        padding-bottom: calc(20px + env(safe-area-inset-bottom));
+    }
+}

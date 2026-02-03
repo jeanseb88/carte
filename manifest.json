@@ -1,0 +1,26 @@
+{
+    "name": "Jean-Sébastien Rodriguez | Collectif Nord",
+    "short_name": "JS Rodriguez",
+    "description": "Carte d'affaires virtuelle de Jean-Sébastien Rodriguez, Président de Collectif Nord",
+    "start_url": "./",
+    "display": "standalone",
+    "background_color": "#1A2744",
+    "theme_color": "#1A2744",
+    "orientation": "portrait",
+    "icons": [
+        {
+            "src": "images/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "images/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any maskable"
+        }
+    ],
+    "categories": ["business"],
+    "lang": "fr-CA"
+}
